@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Oleo+Script:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=call" />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<style>
+   
+</style>
+<body>
+    <div class="container-fluid" id="header">
+        <div class="row" id="h-row">
+            <div class="col-sm-2">
+                <svg class="d-inline" width="20px" height="20px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" id="mail" class="icon glyph" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path d="M22,8.32V18a2,2,0,0,1-2,2H4a2,2,0,0,1-2-2V8.69L4,9.78l7.52,4.1A1,1,0,0,0,12,14a1,1,0,0,0,.5-.14L20,9.49Z" style="fill:#b30000"></path><path d="M22,6h0L20,7.18l-8,4.67L4,7.5,2,6.4V6A2,2,0,0,1,4,4H20A2,2,0,0,1,22,6Z" style="fill:#b30000"></path></g></svg>
+                <p class="d-inline-block div1"> Example@gmail.com</p>
+            </div>
+            <div class="col-sm-2">
+                <svg fill="#b30000" width="20px" height="20px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" stroke="#ff4b5c"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>phone</title> <path d="M0 10.375c0 0.938 0.344 1.969 0.781 3.063s1 2.125 1.438 2.906c1.188 2.063 2.719 4.094 4.469 5.781s3.813 3.094 6.125 3.938c1.344 0.531 2.688 1.125 4.188 1.125 0.75 0 1.813-0.281 2.781-0.688 0.938-0.406 1.781-1.031 2.094-1.781 0.125-0.281 0.281-0.656 0.375-1.094 0.094-0.406 0.156-0.813 0.156-1.094 0-0.156 0-0.313-0.031-0.344-0.094-0.188-0.313-0.344-0.563-0.5-0.563-0.281-0.656-0.375-1.5-0.875-0.875-0.5-1.781-1.063-2.563-1.469-0.375-0.219-0.625-0.313-0.719-0.313-0.5 0-1.125 0.688-1.656 1.438-0.563 0.75-1.188 1.438-1.625 1.438-0.219 0-0.438-0.094-0.688-0.25s-0.5-0.281-0.656-0.375c-2.75-1.563-4.594-3.406-6.156-6.125-0.188-0.313-0.625-0.969-0.625-1.313 0-0.406 0.563-0.875 1.125-1.375 0.531-0.469 1.094-1.031 1.094-1.719 0-0.094-0.063-0.375-0.188-0.781-0.281-0.813-0.656-1.75-0.969-2.656-0.156-0.438-0.281-0.75-0.313-0.906-0.063-0.094-0.094-0.219-0.125-0.375s-0.094-0.281-0.125-0.406c-0.094-0.281-0.25-0.5-0.406-0.625-0.156-0.063-0.531-0.156-0.906-0.188-0.375 0-0.813-0.031-1-0.031-0.094 0-0.219 0-0.344 0.031h-0.406c-1 0.438-1.719 1.313-2.25 2.344-0.5 1.031-0.813 2.188-0.813 3.219z"></path> </g></svg>
+                <p class="d-inline-block div1">
+                    +0123456789
+                </p>
+            </div>
+            <div class="col-sm-5">
+                <a href="">
+                    <i class="fab fa-twitter border rounded-circle p-2 mt-2 mydiv" id="icon1"></i>
+                </a>
+                <a href="">
+                    <i class="fab fa-facebook border rounded-circle p-2 mt-2" id="icon1"></i>
+                </a>
+                <a href="">
+                    <i class="fab fa-linkedin border rounded-circle p-2 mt-2" id="icon1"></i>
+                </a>
+                <a href="">
+                    <i class="fab fa-instagram border rounded-circle p-2 mt-2" id="icon1"></i>
+                </a>
+                <a href="">
+                    <i class="fab fa-youtube border rounded-circle p-2 mt-2" id="icon1"></i>
+                </a>
+            </div>
+            <div class="col-sm-3">
+                <p class="d-inline-block div2">
+                    Help/
+                </p>
+                <p class="d-inline-block">
+                    Support/
+                </p>
+                <p class="d-inline-block">
+                    Contact
+                </p>
+            </div>
+        </div>
+    </div>
+   <nav class="navbar navbar-expand-sm mynav sticky-top navbar-light">
+                    <a href="" class="navbar-brand">
+                        <img src="IMG_20251210_221053_858-removebg-preview.png" class="imglogo" alt="">
+                        <h1 class="d-inline-block" id="name1">Trvisa</h1>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#coll-nav">
+                           <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="coll-nav">
+                        <ul class="navbar-nav" style="margin-left: 450px;" >
+                        <li class="navbar-item mynav1 active"><a href="" class="nav-link navar" id="color">Home</a></li>
+                        <li class="navbar-item mynav1"><a href="" class="nav-link" id="color">About</a></li>
+                        <li class="navbar-item mynav1"><a href="" class="nav-link" id="color">Service</a></li>
+                        <li class="navbar-item mynav1 dropdown">
+                            <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown" id="color">Pages</a>
+                            <div class="dropdown-menu">
+                                <a href="" class="dropdown-item">Features</a>
+                                <a href="" class="dropdown-item"> Countries</a>
+                                <a href="" class="dropdown-item"> Testimonial</a>
+                                <a href="" class="dropdown-item">Training</a>
+                                <a href="" class="dropdown-item">404 page</a>
+                            </div>
+                        </li>
+                        <li class="navbar-item mynav1"><a href="" class="nav-link" id="color">Contact</a></li>
+                    </ul>
+                    </div>
+                    <a href="">
+                    <i class="fas fa-search border rounded-circle p-2 mt-2 " id="icon2"></i>
+                </a>
+                <button type="button" class="boton"> Get A Quote</button>
+                </nav>
+    <div id="mycarousel" class="carousel slide" data-ride="carousel">
+  <ul class="carousel-indicators">
+    <li data-target="#mycarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#mycarousel" data-slide-to="1"></li>
+  </ul>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="IMG_20251210_221117_435.jpg" alt="" width="100%" height="500" style="filter: brightness(0.5);">
+      <div class="carousel-caption">
+        <h3>SOLUTION FOR ALL TYPES OF VISAS</h3>
+        <h1 id="car-cap">Immigration Process <br> Starts Here!</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam laudantium sequi repudiandae atque, voluptate voluptates aliquam consequuntur nihil itaque, consequatur adipisci nobis, sapiente quod. Aperiam, doloribus esse? Ullam, libero praesentium.</p>
+         <button class="btn btn11">More Details</button>
+        </div>
+    </div>
+    <div class="carousel-item">
+      <img src="IMG_20251210_221122_789.jpg" alt="" style="filter: brightness(0.5);" width="100%" height="500">
+      <div class="carousel-caption">
+        <h3>SOLUTION FOR ALL TYPES OF VISAS</h3>
+        <h1 id="car-cap">Immigration Process <br> Starts Here!</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam laudantium sequi repudiandae atque, voluptate voluptates aliquam consequuntur nihil itaque, consequatur adipisci nobis, sapiente quod. Aperiam, doloribus esse? Ullam, libero praesentium.</p>
+        <button class="btn btn11">More Details</button>
+      </div>
+  </div>
+  <a class="carousel-control-prev" href="#mycarousel" data-slide="prev">
+    <i class="fa fa-angle-left" id="iconleft"></i>
+  </a>
+  <a class="carousel-control-next" href="#mycarousel" data-slide="next">
+    <i class="fa fa-angle-right" id="iconleft"></i>
+  </a>
+</div>
+</div>
+<div class="container-fluid" id="bac">
+    <div class="row">
+        <div class="col-sm-6 mt-5">
+            <img src="IMG_20251210_221125_266-removebg-preview (1).png" alt="" id="imgpmg">
+            <img src="IMG_20251210_221126_885.jpg" alt="" id="image">
+        </div>
+            <div class="col-sm-6 mt-5">
+                <h5>ABOUT THE COMPANY</h5>
+                <h1>WE're Trusted Immigration Consultant Agency</h1>
+                <p class="textp2 mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus sapiente adipisci nobis odio laboriosam laudantium eius. Laudantium, blanditiis magni, consequatur qui exercitationem velit neque aliquam dolor at ullam molestiae modi!</p>
+                <div class="container-fluid">
+                <div class="row">
+                <div class="col-sm-6 ">
+                   <div class="media">
+                     <i class="fa fa-map-marked-alt" id="myicon"></i>
+                     <div class="media-body">
+                        <p id="best">Best Immigration Resources</p>
+                     </div>
+                   </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="media">
+                     <i class="fa fa-passport" id="myicon"></i>
+                     <div class="media-body">
+                        <p id="best1">Return Visas Available</p>
+                     </div>
+                   </div>
+                </div>
+                </div>
+                <div class="row pt-5">
+                <div class="col-sm-5 justify-content-center pt-3" id="card">
+                    <i class="fa fa-ticket-alt" id="tick"></i>
+                    <br>
+                    <h1>34</h1>
+                    <p>YEARS OF <br> EXPERIENCE</p>
+                </div>
+                <div class="col-sm-7 mt-3">
+                    <div class="media">
+                        <i class="fa fa-check" id="chek"></i>
+                        <div class="media-body">
+                           <h5 class="offer">Offer 100% Genuin Assistance</h5>
+                        </div>
+                    </div>
+                    <div class="media mt-2">
+                        <i class="fa fa-check" id="chek"></i>
+                        <div class="media-body">
+                           <h5 class="offer">It's Faster & Reliable Executive</h5>
+                        </div>
+                    </div>
+                    <div class="media mt-2">
+                        <i class="fa fa-check" id="chek"></i>
+                        <div class="media-body">
+                           <h5 class="offer">Accurate & Expert Advice</h5>
+                        </div>
+                    </div>
+                    <div class="media mt-4">
+                        <svg fill="#000233" width="66px" height="66px" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path d="M11.748 5.773S11.418 5 10.914 5c-.496 0-.754.229-.926.387S6.938 7.91 6.938 7.91s-.837.731-.773 2.106c.054 1.375.323 3.332 1.719 6.058 1.386 2.72 4.855 6.876 7.047 8.337 0 0 2.031 1.558 3.921 2.191.549.173 1.647.398 1.903.398.26 0 .719 0 1.246-.385.536-.389 3.543-2.807 3.543-2.807s.736-.665-.119-1.438c-.859-.773-3.467-2.492-4.025-2.944-.559-.459-1.355-.257-1.699.054-.343.313-.956.828-1.031.893-.112.086-.419.365-.763.226-.438-.173-2.234-1.148-3.899-3.426-1.655-2.276-1.837-3.02-2.084-3.824a.56.56 0 0 1 .225-.657c.248-.172 1.161-.933 1.161-.933s.591-.583.344-1.27-1.906-4.716-1.906-4.716z"></path></g></svg>
+                        <div class="media-body">
+                            <h5 class="mt-2 have">Have Any Questions?</h5>
+                            <h5 class="free">Free:+0123 456 7890</h5>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+        </div>
+        </div>
+</div>
+<div class="container-fluid opacity  pt-5">
+    <div class="row justify-content-center gx-4 d-flex">
+       <div class="col-sm-3 mt-5 pb-5">
+             <div class="div11 ml-5">
+                 <div class="in1">
+                    <div class="mydiv1">
+                       <i class="fa fa-passport" id="icons"></i>
+                    </div>
+                 </div>
+                 <div class="in2">
+                     <h6 class="visa">VISA CATEGORIES</h6>
+                     <h4 class="numbers">14+</h4>
+                 </div>
+             </div>
+        </div>
+        <div class="col-sm-3  mt-5  pb-5">
+             <div class="div11 ml-5">
+                 <div class="in1">
+                     <div class="mydiv1">
+                     <i class="fa fa-users" id="icons1"></i>
+                     </div>
+                 </div>
+                 <div class="in2">
+                   <h6 class="visa">TEAM MEMBERS</h6>
+                   <h4 class="numbers">300+</h4>
+                 </div>
+             </div>
+            </div>
+        <div class="col-sm-3  mt-5  pb-5">
+             <div class="div11 ml-5">
+                 <div class="in1">
+                     <div class="mydiv1">
+                         <i class="fa fa-user-check" id="icons1"></i>
+                     </div>
+                 </div>
+                 <div class="in2">
+                     <h6 class="visa">VISA PROCESS</h6>
+                     <h4 class="numbers">3.5K</h4>
+                 </div>
+             </div>
+            </div>
+        <div class="col-sm-3  mt-5 pb-5">
+             <div class="div11 ml-5">
+                 <div class="in1">
+                     <div class="mydiv1">
+                         <i class="fa fa-handshake" id="icons1"></i>
+                     </div>
+                 </div>
+                 <div class="in2">
+                      <h6 class="visa">SUCCESS RATES</h6>
+                      <h4 class="numbers">100%</h4>
+                 </div>
+             </div>
+            </div>
+    </div>
+</div>
+<div class="container-fluid text-center pt-5 bg-light">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="section-title">
+                   <pre> <span>VISA CATEGORIES</span></pre>
+                </div>
+                <h1 class="en-head">Enabling Your Immigration <br> Successfully</h1>
+                <p class="ml-5 mr-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias, molestiae nulla. Explicabo, quas placeat ad unde repudiandae distinctio nobis facere ab accusamus quasi, rerum rem maxime beatae debitis fugiat officia?</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-4 pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251217_172559_660.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Job Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Job Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251210_221103_862.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Business Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Business Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251210_221109_389.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Diplomatic Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Diplomatic Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-sm-4 pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251210_221105_836.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Student Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Student Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251217_172559_578.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Residence Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Residence Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4  pt-5">
+                <div class="container2">
+                    <div class="photo">
+                        <img src="IMG_20251217_172600_218.jpg" alt="" class="img1">
+                    </div>
+                    <button class="btn btn1 mt-n4">Tourist Visa</button>
+                    <button class="btn mt-4 btn2">Explore More</button>
+                    <div class="overlay">
+                        <div class="overlay2">
+                            <p class="d-flex justify-content-center mt-2 mb-3 btn3">Tourist Visa</p>
+                            <span class="text-white d-block mt-n4">____________________________________________________</span>
+                            <p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero tempora illum sequi facere deleniti, culpa nihil! Assumenda nostrum explicabo recusandae nesciunt dignissimos. Deserunt consectetur nisi sit consequatur, accusamus laboriosam cum!</p>
+                            <button class="btn btn4">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-light text-center">
+        <div class="row pt-5">
+            <div class="col-sm-12">
+                <div class="section-title1">
+                   <pre> <span>WHY CHOOSE US</span></pre>
+                </div>
+                <h1 class="en-head">Offer Tailor Made Service That Our <br> Client Requires</h1>
+                <p class="ml-5 mr-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias, molestiae nulla. Explicabo, quas placeat ad unde repudiandae distinctio nobis facere ab accusamus quasi, rerum rem maxime beatae debitis fugiat officia?</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-3 pt-5">
+                <div class="card"> 
+                  <div class="header"> 
+                     <div class="imagee">
+                         <i class="fa fa-dollar-sign"></i>
+                     </div> 
+                   <div class="content">
+                         <span class="title"><h4>Cost-Effective</h4></span> 
+                         <p class="message mt-3">Thank you for your purchase. you package will be delivered within 2 days of your purchase</p> 
+                   </div> 
+                   <div class="actions mt-4">
+                         <button type="button" class="history ml-3">Read More <i class="fa fa-arrow-right ml-1"></i></button> 
+                   </div> 
+                   <div class="overlay3"></div>
+                  </div> 
+                </div>
+            </div>
+            <div class="col-sm-3 pt-5">
+                <div class="card"> 
+                  <div class="header"> 
+                     <div class="imagee">
+                         <i class="fab fa-cc-visa"></i>
+                     </div> 
+                   <div class="content">
+                         <span class="title"><h4>Visa Assistance</h4></span> 
+                         <p class="message mt-3">Thank you for your purchase. you package will be delivered within 2 days of your purchase</p> 
+                   </div> 
+                   <div class="actions mt-4">
+                         <button type="button" class="history ml-3">Read More <i class="fa fa-arrow-right ml-1"></i></button> 
+                   </div> 
+                   <div class="overlay3"></div>
+                  </div> 
+  
+                </div>
+            </div>
+            <div class="col-sm-3 pt-5">
+                <div class="card"> 
+                  <div class="header"> 
+                     <div class="imagee">
+                         <i class="fa fa-passport"></i>
+                     </div> 
+                   <div class="content">
+                         <span class="title"><h4>Faster Processing</h4></span> 
+                         <p class="message mt-3">Thank you for your purchase. you package will be delivered within 2 days of your purchase</p> 
+                   </div> 
+                   <div class="actions mt-4">
+                         <button type="button" class="history ml-3">Read More <i class="fa fa-arrow-right ml-1"></i></button> 
+                   </div> 
+                   <div class="overlay3"></div>
+                  </div> 
+  
+                </div>
+            </div>
+            <div class="col-sm-3 pt-5">
+                <div class="card"> 
+                  <div class="header"> 
+                     <div class="imagee">
+                         <i class="fa fa-users"></i>
+                     </div> 
+                   <div class="content">
+                         <span class="title"><h4>Direct Interviews</h4></span> 
+                         <p class="message mt-3">Thank you for your purchase. you package will be delivered within 2 days of your purchase</p> 
+                   </div> 
+                   <div class="actions mt-4">
+                         <button type="button" class="history ml-3">Read More <i class="fa fa-arrow-right ml-1"></i></button> 
+                   </div> 
+                   <div class="overlay3"></div>
+                  </div> 
+  
+                </div>
+            </div>
+        </div>
+        <div class="row d-flex justify-content-center">
+            <button class="btn btn11 mt-5">More Features</button>
+        </div>
+    </div>
+    <div class="container-fluid bg-light text-center">
+        <div class="row">
+            <div class="col-sm-12 pt-5">
+                <div class="section-title2">
+                   <pre> <span>COUNTRIES WE OFFER</span></pre>
+                </div>
+                <h1 class="en-head">Immigration & Visa Services <br> Following Countries</h1>
+                <p class="ml-5 mr-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias, molestiae nulla. Explicabo, quas placeat ad unde repudiandae distinctio nobis facere ab accusamus quasi, rerum rem maxime beatae debitis fugiat officia?</p>
+            </div>
+        </div>
+        <div class="row">
+           <div class="col-sm-3 pt-5">
+              <div class="mydivv">
+                 <div class="destination-card">
+                     <div class="flag">
+                         <img src="IMG_20251210_221050_711.jpg" alt="">
+                     </div>
+                     <img src="IMG_20251210_221048_912.jpg" class="img-fluid destination-img" alt="">
+                     <div class="overlayy d-flex justify-content-center text-white align-content-center">
+                         <h5 class="country">
+                             BRAZIL
+                         </h5>
+                     </div>
+                 </div>
+             </div>
+          </div>
+          <div class="col-sm-3 pt-5">
+              <div class="mydivv">
+                 <div class="destination-card">
+                     <div class="flag">
+                         <img src="IMG_20251210_221121_057.jpg" alt="">
+                     </div>
+                     <img src="IMG_20251210_221037_238.jpg" class="img-fluid destination-img" alt="">
+                     <div class="overlayy d-flex justify-content-center text-white align-content-center">
+                         <h5 class="country">
+                             INDIA
+                         </h5>
+                     </div>
+                 </div>
+             </div>
+          </div>
+          <div class="col-sm-3 pt-5">
+              <div class="mydivv">
+                 <div class="destination-card">
+                     <div class="flag">
+                         <img src="IMG_20251210_221057_345.jpg" alt="">
+                     </div>
+                     <img src="IMG_20251210_221041_285.jpg" class="img-fluid destination-img" alt="">
+                     <div class="overlayy d-flex justify-content-center text-white align-content-center">
+                         <h5 class="country">
+                             USA
+                         </h5>
+                     </div>
+                 </div>
+             </div>
+          </div>
+          <div class="col-sm-3 pt-5">
+              <div class="mydivv">
+                 <div class="destination-card">
+                     <div class="flag">
+                         <img src="IMG_20251210_221119_055.jpg" alt="">
+                     </div>
+                     <img src="IMG_20251210_221043_245.jpg" class="img-fluid destination-img" alt="">
+                     <div class="overlayy d-flex justify-content-center text-white align-content-center">
+                         <h5 class="country">
+                             ITALY
+                         </h5>
+                     </div>
+                 </div>
+             </div>
+          </div>
+       </div>
+       <div class="row pt-5">
+       <div class="col-sm-12">
+         <button class="btn btn11">
+            More Countries
+        </button>
+       </div>
+       </div>
+    </div>
+    <div class="container-fluid bg-light text-center">
+        <div class="row">
+            <div class="col-sm-12 pt-5">
+                <div class="section-title3">
+                   <pre> <span>CHECK OUR TRAINING</span></pre>
+                </div>
+                <h1 class="en-head">Get The Best Coaching Service <br> Training With Our Travisa</h1>
+                <p class="ml-5 mr-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias, molestiae nulla. Explicabo, quas placeat ad unde repudiandae distinctio nobis facere ab accusamus quasi, rerum rem maxime beatae debitis fugiat officia?</p>
+            </div>
+        </div>
+        <div class="row pt-5">
+            <div class="col-sm-3 pt-5">
+                 <div class="mydivm">
+                     <div class="mypic">
+                          <img src="IMG_20251210_221045_382.jpg" class="mypic" alt="">
+                     </div>
+                 <div class="overlays">
+                     <h5 class="ielts text-center">
+                         IELTS <br> Coaching
+                     </h5>
+                 </div>
+                 <div class="overlayy2">
+                     <h5 class="text-center mt-3 mb-3">
+                          IELTS Coaching
+                     </h5>
+                     <p class=" mt-3 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt ipsa nemo id molestiae nobis you are a very good person in this world</p>
+                     <button class="btn text-white mt-3 mb-3"> read more <i class="fa fa-arrow-right"></i></button>
+                 </div>
+                 </div>
+            </div>
+             <div class="col-sm-3 pt-5">
+                 <div class="mydivm">
+                     <div class="mypic">
+                          <img src="IMG_20251210_221047_087.jpg" class="mypic" alt="">
+                     </div>
+                 <div class="overlays">
+                     <h5 class="ielts text-center">
+                         TOEFL <br> Coaching
+                     </h5>
+                 </div>
+                 <div class="overlayy2">
+                     <h5 class="text-center mt-3 mb-3">
+                          TOEFL Coaching
+                     </h5>
+                     <p class=" mt-3 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt ipsa nemo id molestiae nobis you are a very good person in this world</p>
+                     <button class="btn text-white mt-3 mb-3"> read more <i class="fa fa-arrow-right"></i></button>
+                 </div>
+                 </div>
+            </div>
+             <div class="col-sm-3 pt-5">
+                 <div class="mydivm">
+                     <div class="mypic">
+                          <img src="IMG_20251210_221052_411.jpg" class="mypic" alt="">
+                     </div>
+                 <div class="overlays">
+                     <h5 class="ielts text-center">
+                         PTE <br> Coaching
+                     </h5>
+                 </div>
+                 <div class="overlayy2">
+                     <h5 class="text-center mt-3 mb-3">
+                          PTE Coaching
+                     </h5>
+                     <p class=" mt-3 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt ipsa nemo id molestiae nobis you are a very good person in this world</p>
+                     <button class="btn text-white mt-3 mb-3"> read more <i class="fa fa-arrow-right"></i></button>
+                 </div>
+                 </div>
+            </div>
+             <div class="col-sm-3 pt-5">
+                 <div class="mydivm">
+                     <div class="mypic">
+                          <img src="IMG_20251210_221038_558.jpg" class="mypic" alt="">
+                     </div>
+                 <div class="overlays">
+                     <h5 class="ielts text-center">
+                         OET <br> Coaching
+                     </h5>
+                 </div>
+                 <div class="overlayy2">
+                     <h5 class="text-center mt-3 mb-3">
+                          OET Coaching
+                     </h5>
+                     <p class=" mt-3 mb-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt ipsa nemo id molestiae nobis you are a very good person in this world</p>
+                     <button class="btn text-white mt-3 mb-3"> read more <i class="fa fa-arrow-right"></i></button>
+                 </div>
+                 </div>
+            </div>
+        </div>
+        <div class="row pt-5">
+            <div class="col-sm-12 d-flex justify-content-center align-items-center">
+                <button class="btn btn11">View More</button>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-light pb-5">
+     <div class="divicon d-flex justify-content-end" style="font-size: 30px;">
+       <a class="iconn" href="#demo" data-slide="prev">
+    <i class="fa fa-angle-left mr-5"></i>
+  </a>
+  <a class="iconn2" href="#demo" data-slide="next">
+    <i class="fa fa-angle-right"></i>
+  </a>
+    </div>
+
+<div id="demo" class="carousel slide" data-ride="carousel">
+  <ul class="carousel-indicators">
+    <li data-target="#demo" data-slide-to="0" class="active"></li>
+    <li data-target="#demo" data-slide-to="1"></li>
+  </ul>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="container">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="bac1">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi porro at fuga harum sunt voluptates expedita, quam sapiente quidem in a exercitationem, voluptas placeat nesciunt? Cupiditate, necessitatibus. Earum, quidem unde.</p>
+                    <div class="star mt-n3">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                </div>
+                <div class="media mt-3 ml-4 p-3">
+                    <img src="IMG_20251210_221059_295.jpg" alt="" class="mr-3 mt-3 rounded-circle">
+                    <div class="media-body mt-4">
+                        <h4 class="person">Person Name</h4>
+                        <p>profession</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="bac1">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi porro at fuga harum sunt voluptates expedita, quam sapiente quidem in a exercitationem, voluptas placeat nesciunt? Cupiditate, necessitatibus. Earum, quidem unde.</p>
+                    <div class="star mt-n3">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                </div>
+                <div class="media mt-3 ml-4 p-3">
+                    <img src="IMG_20251210_221101_109.jpg" alt="" class="mr-3 mt-3 rounded-circle">
+                    <div class="media-body mt-4">
+                        <h4 class="person">Person Name</h4>
+                        <p>profession</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="bac1">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi porro at fuga harum sunt voluptates expedita, quam sapiente quidem in a exercitationem, voluptas placeat nesciunt? Cupiditate, necessitatibus. Earum, quidem unde.</p>
+                    <div class="star mt-n3">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                </div>
+                <div class="media mt-3 ml-4 p-3">
+                    <img src="IMG_20251210_221059_295.jpg" alt="" class="mr-3 mt-3 rounded-circle">
+                    <div class="media-body mt-4">
+                        <h4 class="person">Person Name</h4>
+                        <p>profession</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="bac1">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi porro at fuga harum sunt voluptates expedita, quam sapiente quidem in a exercitationem, voluptas placeat nesciunt? Cupiditate, necessitatibus. Earum, quidem unde.</p>
+                    <div class="star mt-n3">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                    </div>
+                </div>
+                <div class="media mt-3 ml-4 p-3">
+                    <img src="IMG_20251210_221101_109.jpg" alt="" class="mr-3 mt-3 rounded-circle">
+                    <div class="media-body mt-4">
+                        <h4 class="person">Person Name</h4>
+                        <p>profession</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+  
+</div>
+   </div>
+    <div class="container-fluid bg-light text-center">
+        <div class="row pt-5">
+            <div class="col-sm-12">
+                <div class="section-title">
+                   <pre> <span>VISA CATEGORIES</span></pre>
+                </div>
+                <h1 class="en-head">Enabling Your Immigration <br> Successfully</h1>
+                <p class="ml-5 mr-5" id="mtn">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias, molestiae nulla. Explicabo, quas placeat ad unde repudiandae distinctio nobis facere ab accusamus quasi, rerum rem maxime beatae debitis fugiat officia?</p>
+            </div>
+        </div>
+        <div class="row pb-5">
+            <div class="col-sm-3 pt-5">
+                <div class="divbac">
+                  <div class="divpic">
+                     <img src="IMG_20251210_221107_105.jpg" alt="" class="divimg">
+                  </div>
+               <div class="divtext">
+                  <h4>Australia</h4>
+                  <h6 id="phon">+123 456 7890</h6>
+                  <p>travisa@example.com</p>
+                  <p>123,first floor, 123 st roots <br> terrace los angeles 900 10 united <br> states of america</p>
+               </div>
+                </div>
+            </div>
+             <div class="col-sm-3 pt-5">
+                <div class="divbac">
+                  <div class="divpic">
+                     <img src="IMG_20251210_221110_616.jpg" alt="" class="divimg">
+                  </div>
+               <div class="divtext">
+                  <h4>Canada</h4>
+                  <h6 id="phon">+123 456 7890</h6>
+                  <p>travisa@example.com</p>
+                  <p>123,first floor, 123 st roots <br> terrace los angeles 900 10 united <br> states of america</p>
+               </div>
+                </div>
+            </div>
+             <div class="col-sm-3  pt-5">
+                <div class="divbac">
+                  <div class="divpic">
+                     <img src="IMG_20251210_221101_777.jpg" alt="" class="divimg">
+                  </div>
+               <div class="divtext">
+                  <h4>United Kingdom</h4>
+                  <h6 id="phon">+123 456 7890</h6>
+                  <p>travisa@example.com</p>
+                  <p>123,first floor, 123 st roots <br> terrace los angeles 900 10 united <br> states of america</p>
+               </div>
+                </div>
+            </div>
+             <div class="col-sm-3 pt-5">
+                <div class="divbac">
+                  <div class="divpic">
+                     <img src="IMG_20251210_221113_881.jpg" alt="" class="divimg">
+                  </div>
+               <div class="divtext">
+                  <h4>India</h4>
+                  <h6 id="phon">+123 456 7890</h6>
+                  <p>travisa@example.com</p>
+                  <p>123,first floor, 123 st roots <br> terrace los angeles 900 10 united <br> states of america</p>
+               </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid footer">
+        <div class="row pt-5">
+            <div class="col-sm-3 pt-5 pb-5" id="foot">
+            <a href="">
+                <h3 class="f-head pb-2" id="f-hov">contact us</h3>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov"><i class="fa fa-map-marker-alt"></i> 123 street new york usa</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov"> <i class="fa fa-envelope"></i> info@example.com</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov"> <i class="fa fa-phone"></i> +123 456 7890</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov"> <i class="fa fa-file-alt"></i> +012 345 6789</p>
+            </a>
+            <a href="">
+                <i class="fab fa-facebook text-white" ></i>
+            </a>
+            <a href="">
+                <i class="fab fa-twitter ml-3 text-white"></i>
+            </a>
+            <a href="">
+                <i class="fab fa-instagram ml-3 text-white" ></i>
+            </a>
+            <a href="">
+                <i class="fab fa-linkedin ml-3 text-white"></i>
+            </a>
+        </div>
+        <div class="col-sm-3 pt-5 pb-5" id="foot">
+            <a href="">
+                <h3 class="f-head pb-2" id="f-hov">opening time</h3>
+            </a>
+            <a href="">
+                <p class="day mb-n1" id="f-hov">mon-friday</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov">09.00 am to 07.00 pm</p>
+            </a>
+            <a href="">
+                <p class="day mb-n1" id="f-hov">satday</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov">10.00 am to 05.00 pm</p>
+            </a>
+            <a href="">
+                <p class="day mb-n1" id="f-hov">vacation</p>
+            </a>
+            <a href="">
+                <p class="text-white" id="f-hov">all sunday is our vacation</p>
+            </a>
+        </div>
+        <div class="col-sm-3 pt-5 pb-5 text-white" id="foot">
+            <a href="">
+                <h3 class="f-head pb-2" id="f-hov">our services</h3>
+            </a>
+            <a href="">
+                <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> business</p>
+            </a>
+            <a href="">
+                <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> evaluation</p>
+            </a>
+            <a href="">
+                <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> migrate</p>
+            </a>
+            <a href="">
+                <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> study</p>
+            </a>
+           <a href="">
+             <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> counselling</p>
+           </a>
+            <a href="">
+                <p class="mb-n text-white" id="f-hov"> <i class="fa fa-angle-right"></i> work/career</p>
+            </a>
+        </div>
+        <div class="col-sm-3 pt-5 pb-5" id="foot">
+            <h3 class="f-head pb-2" id="f-hov">newseletter</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat nisi autem <br> quisquam sapiente eveniet aliquid totam, voluptas lab</p>
+            <input type="email" placeholder="enter your email" class="form">
+            <input type="submit" class="submit">
+        </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init();
+</script>
+</body>
+</html>
